@@ -1,2 +1,3 @@
-# THE-FUTURE-MAN
-Are You From The Future?
+Lets See If You're Really From The Future
+Understand This?
+《《《》》》¿°₩♤○¡`₩◇○♤●◇~♧°♡》■☆♤●♡♤•¡¿■
